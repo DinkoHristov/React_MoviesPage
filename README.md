@@ -1,16 +1,68 @@
-# React + Vite
+# React_MoviesPage 🎬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**React_MoviesPage** is a modern, lightweight web application for browsing and discovering movies currently playing in cinemas.  
+It provides a clean, fast, and responsive user experience built with React and Vite, making it perfect for movie lovers who want a simple and enjoyable way to explore films.
 
-Currently, two official plugins are available:
+The project is designed with clean architecture and beginner-friendly code, making it a great showcase project for learning and portfolio use.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Table of Contents
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Installation & Setup](#installation--setup)
+- [Usage](#usage)
+- [Project Structure](#project-structure)
+- [Contributing](#contributing)
+- [License](#license)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+✨ **User-friendly movie browsing**  
+Browse a curated list of movies with clear titles, images, and basic details.
+
+🔍 **Fast search functionality**  
+Quickly find movies by name using the built-in search feature.
+
+📱 **Fully responsive design**  
+Works seamlessly on desktop, tablet, and mobile devices.
+
+⚡ **Fast performance**  
+Powered by Vite for lightning-fast startup and build times.
+
+🧩 **Clean and maintainable code**  
+Organized structure and reusable components make the project easy to understand and extend.
+
+---
+
+## Tech Stack
+
+- **Frontend Framework:** React (functional components & hooks)
+- **Build Tool:** Vite
+- **Styling:** Pure CSS
+- **Linting & Code Quality:** ESLint
+
+---
+
+## Installation & Setup
+
+Follow these steps to run the project locally:
+
+```bash
+# Clone the repository
+git clone
+
+# Navigate into the project folder
+cd React_MoviesPage
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+# Build the project for production
+npm run build
